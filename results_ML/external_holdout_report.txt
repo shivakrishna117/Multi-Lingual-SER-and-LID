@@ -1,0 +1,41 @@
+=== english_cremad (external, n=200) ===
+ACC=53.50%  UAR=53.50%
+              precision    recall  f1-score   support
+
+       angry       0.83      0.50      0.62        50
+       happy       0.55      0.68      0.61        50
+     neutral       0.40      0.42      0.41        50
+         sad       0.48      0.54      0.51        50
+
+    accuracy                           0.54       200
+   macro avg       0.57      0.54      0.54       200
+weighted avg       0.57      0.54      0.54       200
+
+Confusion matrix ['angry', 'happy', 'neutral', 'sad']:
+[[25 17  6  2]
+ [ 5 34  5  6]
+ [ 0  8 21 21]
+ [ 0  3 20 27]]
+  In-corpus (RAVDESS/EMO-DB) ACC=61.8% UAR=61.7% (n=144)
+  Gap: -8.3pp ACC, -8.2pp UAR (negative = worse on genuinely new data)
+
+=== german_pavoque (external, n=200) ===
+ACC=28.00%  UAR=28.00%
+              precision    recall  f1-score   support
+
+       angry       0.50      0.02      0.04        50
+       happy       0.19      0.14      0.16        50
+     neutral       0.00      0.00      0.00        50
+         sad       0.30      0.96      0.46        50
+
+    accuracy                           0.28       200
+   macro avg       0.25      0.28      0.16       200
+weighted avg       0.25      0.28      0.16       200
+
+Confusion matrix ['angry', 'happy', 'neutral', 'sad']:
+[[ 1 26  0 23]
+ [ 1  7  0 42]
+ [ 0  3  0 47]
+ [ 0  1  1 48]]
+  In-corpus (RAVDESS/EMO-DB) ACC=65.4% UAR=67.8% (n=52)
+  Gap: -37.4pp ACC, -39.8pp UAR (negative = worse on genuinely new data)

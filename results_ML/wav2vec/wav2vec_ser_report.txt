@@ -1,0 +1,23 @@
+============================================================
+  LACE-FiLM v2 — wav2vec 2.0 — Multilingual SER
+  Boosts: FiLM + Contrastive + Prototypical + TTA
+============================================================
+
+  WAR          : 74.05%
+  UAR          : 74.04%
+  LID Accuracy : 100.00%
+
+  Features     : wav2vec2-base, last 6 layers, (150,768)
+  TTA steps    : 5
+  Seeds        : [42, 123, 7]
+
+              precision    recall  f1-score   support
+
+       angry       0.89      0.70      0.79        81
+       happy       0.68      0.79      0.73        82
+     neutral       0.83      0.74      0.78       103
+         sad       0.62      0.73      0.67        77
+
+    accuracy                           0.74       343
+   macro avg       0.75      0.74      0.74       343
+weighted avg       0.76      0.74      0.74       343

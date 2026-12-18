@@ -1,0 +1,31 @@
+# Allow-list: ignore everything, then re-include code, docs and result summaries.
+# Datasets (RAVDESS, EMO-DB, IESC, in-house Telugu) and trained models are NOT published.
+*
+!*/
+!.gitignore
+!README.md
+!/*.py
+!/*.sh
+!app_ML/*.py
+!doc_assets/*.py
+!doc_assets/*.png
+!external_holdout/README.md
+!results_ML/*.txt
+!results_ML/*.png
+!results_ML/*/*.txt
+!results_ML/*/*.png
+results_ML/rerun_speakerfix_log.txt
+results_ML/kfold_cv/
+_session_split_backup_*/
+_leaky_split_backup/
+.vs/
+.vscode/
+__pycache__/
+data_ML/
+models_ML/
+english_ML/
+german_ML/
+hindi_ML/
+telugu_ML/
+results_ML/*log*.txt
+results_ML/english_test/

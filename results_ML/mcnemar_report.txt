@@ -1,0 +1,9 @@
+Paired McNemar tests, speaker-independent test set
+
+baseline  n=343  ACC=68.22%  UAR=68.77%
+film      n=343  ACC=67.06%  UAR=66.56%
+wav2vec   n=343  ACC=74.05%  UAR=74.04%
+
+baseline vs film: baseline-only correct=37, film-only correct=33, exact p=0.7202, chi2(cc) p=0.7199
+baseline vs wav2vec: baseline-only correct=37, wav2vec-only correct=57, exact p=0.04945, chi2(cc) p=0.05003
+film vs wav2vec: film-only correct=33, wav2vec-only correct=57, exact p=0.01487, chi2(cc) p=0.01533

@@ -1,0 +1,13 @@
+SER Test Accuracy : 0.6822
+SER UAR           : 0.6877
+
+              precision    recall  f1-score   support
+
+       angry       0.81      0.72      0.76        81
+       happy       0.72      0.59      0.64        82
+     neutral       0.72      0.63      0.67       103
+         sad       0.55      0.82      0.66        77
+
+    accuracy                           0.68       343
+   macro avg       0.70      0.69      0.68       343
+weighted avg       0.70      0.68      0.68       343

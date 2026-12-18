@@ -1,0 +1,18 @@
+=======================================================
+  LACE-FiLM — MULTILINGUAL SER RESULTS
+  Architecture: MHA-CRNN-BiGRU + FiLM Language Conditioning
+=======================================================
+
+  WAR (Accuracy): 67.06%
+  UAR           : 66.56%
+
+              precision    recall  f1-score   support
+
+       angry       0.83      0.64      0.72        81
+       happy       0.66      0.60      0.63        82
+     neutral       0.69      0.75      0.72       103
+         sad       0.55      0.68      0.61        77
+
+    accuracy                           0.67       343
+   macro avg       0.68      0.67      0.67       343
+weighted avg       0.68      0.67      0.67       343
