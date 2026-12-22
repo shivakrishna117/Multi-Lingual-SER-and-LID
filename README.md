@@ -26,8 +26,6 @@ Four emotion classes: angry, happy, neutral, sad. Classes are balanced across la
 
 ## Results (speaker-independent test set)
 
-| Model | UAR | Accuracy |
-|---|---|---|
 Test set: 343 clips from speakers never seen in training. Chance UAR is 25%.
 
 | Model | UAR | Accuracy |
